@@ -34,11 +34,12 @@
       position:fixed;top:0;left:0;right:0;z-index:100;
       background:rgba(6,12,20,0.95);backdrop-filter:blur(14px);
       border-bottom:1px solid var(--bord);
-      display:flex;align-items:center;justify-content:space-between;
-      padding:0 5vw;height:58px;
+      display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+      padding:6px 5vw 4px;height:auto;
     }
-    .nav-logo{font-family:'Orbitron',monospace;color:var(--acc);font-size:12px;letter-spacing:2.5px;}
-    .nav-links{display:flex;gap:22px;list-style:none;}
+    .nav-logo{font-family:'Orbitron',monospace;color:var(--acc);font-size:12px;letter-spacing:2.5px;display:block;width:100%;text-align:left;}
+    .nav-links{display:flex;gap:22px;list-style:none;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;width:100%;padding-bottom:2px;}
+    .nav-links::-webkit-scrollbar{display:none;}
     .nav-links a{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;}
     .nav-links a:hover{color:var(--acc);}
     main{position:relative;z-index:1;}
@@ -339,7 +340,7 @@
     <div class="pill"><span class="dot dot-green"></span>Baterias Li-ion / LiFePO4 / NCM / Ni-MH</div>
     <div class="pill"><span class="dot dot-blue"></span>BMS &amp; Módulos de Controle</div>
     <div class="pill"><span class="dot dot-blue"></span>Eletrônica Industrial</div>
-    <div class="pill"><span class="dot dot-amber"></span>Veículos Elétricos (Ninebot, Segway, DBS, Odeway)</div>
+    <div class="pill"><span class="dot dot-amber"></span>Veículos Elétricos (Ninebot, Segway, Odeway, DBS)</div>
     <div class="pill"><span class="dot dot-amber"></span>Reparo em Placas Eletrônicas</div>
     <div class="pill"><span class="dot dot-blue"></span>Física Aplicada</div>
     <div class="pill"><span class="dot dot-green"></span>Liderança Técnica</div>
@@ -377,10 +378,7 @@
         <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
         Grupo DBS
       </div>
-      <div class="chip">
-        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        Odeway
-      </div>
+
     </div>
   </div>
 </section>
@@ -395,7 +393,7 @@
     <p>
       Principal área de especialização: manutenção, produção e desenvolvimento de sistemas de
       armazenamento de energia para mobilidade elétrica. Ampla experiência com veículos das marcas
-      Ninebot, Eswing, Chic Robot, Segway, Wind Runner, DROP, Two Dogs, Grupo DBS e <strong style="color:var(--acc3);">Odeway</strong> —
+      Ninebot, Eswing, Chic Robot, Segway, Wind Runner, DROP, Two Dogs, DBS e <strong style="color:var(--acc3);">Odeway</strong> —
       do diagnóstico eletrônico à montagem completa de packs de bateria NCM, LiFePO4, Ni-MH e Ni-Cd.
     </p>
     <div class="mobility-specs">
@@ -411,8 +409,8 @@
   <div class="proj-grid fade-in" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));">
     <div class="proj-card hl">
       <span class="proj-card-ico">🔋</span>
-      <div class="proj-card-name">Montagem de Pack Li-ion / LiFePO4</div>
-      <div class="proj-card-desc">Produção completa de packs NCM e LiFePO4 com soldagem a ponto, BMS integrado e proteção térmica.</div>
+      <div class="proj-card-name">Montagem de Pack de Baterias de Lítio</div>
+      <div class="proj-card-desc">Produção completa de packs de lítio (NCM, LiFePO4) com soldagem a ponto, BMS integrado e proteção térmica.</div>
       <span class="proj-badge gr">PRODUÇÃO</span>
     </div>
     <div class="proj-card hl">
@@ -425,7 +423,7 @@
       <span class="proj-card-ico">🛵</span>
       <div class="proj-card-name">Manutenção Placas Odeway</div>
       <div class="proj-card-desc">Manutenção de placas eletrônicas, sistemas de bateria e P&amp;D de produtos para a marca Odeway.</div>
-      <span class="proj-badge am">ODEWAY</span>
+      <span class="proj-badge">FABRICANTE</span>
     </div>
     <div class="proj-card hl">
       <span class="proj-card-ico">🔧</span>
@@ -454,12 +452,12 @@
         Montagem e desenvolvimento de packs de baterias NCM, LiFePO4, Ni-MH e Ni-Cd.
         Desenvolvimento de scanner de bateria, BMS, jiga de teste e descarregador de bateria.
         Liderança de mais de 20 projetos técnicos aprovados pela diretoria.
-        Atendimento autônomo a empresas parceiras: <strong style="color:var(--acc2);">Drop Boards, Two Dogs, Grupo DBS e Odeway.</strong>
+        Atendimento autônomo a empresas parceiras: <strong style="color:var(--acc2);">Drop Boards, Two Dogs e Grupo DBS.</strong> Atua também com manutenção e P&D para a marca <strong style="color:var(--acc3);">Odeway</strong> (fabricante de veículos elétricos).
       </p>
       <div class="tl-tags">
         <span class="tag">Liderança Técnica</span><span class="tag">Baterias Li-ion</span>
         <span class="tag">BMS</span><span class="tag">Reparo de Placas</span>
-        <span class="tag">VEs</span><span class="tag">Odeway</span><span class="tag">Grupo DBS</span>
+        <span class="tag">VEs</span><span class="tag">Odeway (fabricante)</span><span class="tag">Grupo DBS</span>
       </div>
     </div>
 
@@ -625,7 +623,7 @@
       <strong>Portfólio técnico construído desde 2017</strong>
       <p style="color:var(--muted);font-size:13.5px;">
         Mais de 20 projetos aprovados pela diretoria na DEX, com resultados financeiros e técnicos
-        significativos — além de projetos autônomos com Drop Boards, Two Dogs, Grupo DBS e Odeway.
+        significativos — além de projetos autônomos com Drop Boards, Two Dogs e Grupo DBS, e desenvolvimento técnico para a Odeway.
       </p>
     </div>
   </div>
@@ -636,7 +634,12 @@
       <div class="proj-cat-title" style="color:var(--acc3);">Mobilidade Elétrica &amp; Baterias</div>
       <div class="proj-grid">
         <div class="proj-card hl"><span class="proj-card-ico">🔋</span><div class="proj-card-name">Pack NCM 36V / 48V</div><div class="proj-card-desc">Montagem de packs com células NCM, BMS integrado e proteção de sobrecorrente para e-bikes e scooters.</div><span class="proj-badge gr">NCM</span></div>
-        <div class="proj-card hl"><span class="proj-card-ico">🔋</span><div class="proj-card-name">Pack LiFePO4 72V</div><div class="proj-card-desc">Montagem de pack de alta tensão em configuração 24S, BMS 80A com balanceamento e fusível eletrônico.</div><span class="proj-badge gr">LIFEPO4</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">🔋</span><div class="proj-card-name">Pack NCM Multi-Célula</div><div class="proj-card-desc">Montagem de packs NCM com configuração customizada, BMS com balanceamento passivo e proteção por fusível eletrônico.</div><span class="proj-badge gr">NCM</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">🛞</span><div class="proj-card-name">Rodas BR8 — Manutenção e Placa RF</div><div class="proj-card-desc">Manutenção de placas RF do modelo BR8, diagnóstico de comunicação sem fio, reparo de drive e sistema de controle.</div><span class="proj-badge am">BR8</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">🐙</span><div class="proj-card-name">Medusa — Placa e Bateria</div><div class="proj-card-desc">Desenvolvimento e manutenção de placa eletrônica e sistema de bateria do modelo Medusa — diagnóstico e solução de falhas.</div><span class="proj-badge">MEDUSA</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">📡</span><div class="proj-card-name">Placa RF S8 / R8 / BR8</div><div class="proj-card-desc">Reparo e desenvolvimento de placas com módulos de radiofrequência para os modelos S8, R8 e BR8 — pairing, alcance e protocolo.</div><span class="proj-badge am">RF</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">🛞</span><div class="proj-card-name">Rodas S7 / I2 — Sistema de Controle</div><div class="proj-card-desc">Manutenção e diagnóstico do sistema de controle das rodas S7 e I2 — eletrônica de potência, driver e sensores.</div><span class="proj-badge gr">S7-I2</span></div>
+        <div class="proj-card hl"><span class="proj-card-ico">💡</span><div class="proj-card-name">Estrobo I2 / X2 / Baú</div><div class="proj-card-desc">Manutenção e desenvolvimento de sistemas de estrobo eletrônico para os modelos I2, X2 e Baú — controle de LEDs de alta potência.</div><span class="proj-badge">ESTROBO</span></div>
         <div class="proj-card hl"><span class="proj-card-ico">⚡</span><div class="proj-card-name">Desenvolvimento de BMS Customizado</div><div class="proj-card-desc">Projeto de BMS com balanceamento passivo, proteção de temperatura, UART e display de estado de carga.</div><span class="proj-badge">BMS</span></div>
         <div class="proj-card hl"><span class="proj-card-ico">📊</span><div class="proj-card-name">Scanner de Bateria</div><div class="proj-card-desc">Ferramenta de diagnóstico desenvolvida internamente para leitura de estado de células, SOC e SOH.</div><span class="proj-badge am">DIAGNÓSTICO</span></div>
         <div class="proj-card hl"><span class="proj-card-ico">🔧</span><div class="proj-card-name">Jiga de Teste de Packs</div><div class="proj-card-desc">Bancada de teste para qualificação de packs — carga, descarga, medição de capacidade residual.</div><span class="proj-badge gr">TOOLING</span></div>
