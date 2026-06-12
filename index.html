@@ -156,14 +156,13 @@
     .skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
     .skill-cat{background:var(--card);border:1px solid var(--bord);border-radius:8px;padding:22px;}
     .skill-cat-title{font-family:'Share Tech Mono',monospace;font-size:11.5px;color:var(--acc2);letter-spacing:2px;margin-bottom:16px;text-transform:uppercase;}
-    .skill-bar-wrap{margin-bottom:13px;}
-    .skill-name-row{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;color:var(--txt);}
-    .skill-pct{font-family:'Share Tech Mono',monospace;color:var(--muted);font-size:11px;}
-    .bar-track{height:3px;background:var(--bord);border-radius:2px;overflow:hidden;}
-    .bar-fill{height:100%;border-radius:2px;transition:width 1.2s ease;}
-    .bar-blue{background:linear-gradient(90deg,var(--acc),#0080ff);}
-    .bar-amber{background:linear-gradient(90deg,var(--acc2),#f87171);}
-    .bar-green{background:linear-gradient(90deg,var(--acc3),#3b82f6);}
+    .skill-bar-wrap{margin-bottom:11px;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+    .skill-name-row{font-size:13px;color:var(--txt);flex:1;}
+    .skill-level-badge{
+      font-family:'Share Tech Mono',monospace;font-size:10px;
+      padding:3px 9px;border-radius:12px;white-space:nowrap;
+      border:1px solid;font-weight:600;letter-spacing:.5px;flex-shrink:0;
+    }
 
     /* MOBILITY */
     .mobility-hero{
@@ -533,80 +532,96 @@
     <div class="skill-cat fade-in">
       <div class="skill-cat-title">🔋 Energia &amp; Baterias</div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Baterias Li-ion / LiFePO4 / NCM</span><span class="skill-pct">95%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-green" style="width:95%"></div></div>
+        <div class="skill-name-row">Baterias Li-ion / LiFePO4 / NCM</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>BMS &amp; Proteção de Células</span><span class="skill-pct">92%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-green" style="width:92%"></div></div>
+        <div class="skill-name-row">BMS &amp; Proteção de Células</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Montagem &amp; Soldagem de Packs</span><span class="skill-pct">93%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-green" style="width:93%"></div></div>
+        <div class="skill-name-row">Montagem &amp; Soldagem de Packs</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Scanner e Diagnóstico de Bateria</span><span class="skill-pct">90%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-green" style="width:90%"></div></div>
+        <div class="skill-name-row">Scanner e Diagnóstico de Bateria</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
     </div>
 
     <div class="skill-cat fade-in">
       <div class="skill-cat-title">⚡ Eletrônica Industrial</div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Reparo em Placas Eletrônicas</span><span class="skill-pct">92%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:92%"></div></div>
+        <div class="skill-name-row">Reparo em Placas Eletrônicas</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Eletrônica de Potência</span><span class="skill-pct">88%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:88%"></div></div>
+        <div class="skill-name-row">Eletrônica de Potência</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Manutenção de Veículos Elétricos</span><span class="skill-pct">94%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:94%"></div></div>
+        <div class="skill-name-row">Manutenção de Veículos Elétricos</div>
+        <span class="skill-level-badge" style="color:#22d3a6;border-color:#22d3a6;background:#22d3a618;">Especialista</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Instrumentação &amp; Metrologia</span><span class="skill-pct">82%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:82%"></div></div>
+        <div class="skill-name-row">Instrumentação &amp; Metrologia</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
     </div>
 
     <div class="skill-cat fade-in">
       <div class="skill-cat-title">🔧 Controle &amp; Desenvolvimento</div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Desenvolvimento de Ferramentas de Teste</span><span class="skill-pct">88%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-amber" style="width:88%"></div></div>
+        <div class="skill-name-row">Desenvolvimento de Ferramentas de Teste</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Motor Elétrico (BLDC / DC)</span><span class="skill-pct">85%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-amber" style="width:85%"></div></div>
+        <div class="skill-name-row">Motor Elétrico (BLDC / DC)</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Alta Tensão (NR-10 certificado)</span><span class="skill-pct">80%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-amber" style="width:80%"></div></div>
+        <div class="skill-name-row">Alta Tensão (NR-10 certificado)</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Adaptações Mecânicas/Eletrônicas</span><span class="skill-pct">82%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-amber" style="width:82%"></div></div>
+        <div class="skill-name-row">Adaptações Mecânicas/Eletrônicas</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
     </div>
 
     <div class="skill-cat fade-in">
       <div class="skill-cat-title">🔬 Física, IA &amp; Ferramentas</div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Osciloscópio &amp; Instrumentos de Medição</span><span class="skill-pct">88%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:88%"></div></div>
+        <div class="skill-name-row">Osciloscópio &amp; Instrumentos de Medição</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Física Básica Aplicada</span><span class="skill-pct">80%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:80%"></div></div>
+        <div class="skill-name-row">Física Básica Aplicada</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Inteligência Artificial (Iniciante)</span><span class="skill-pct">45%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:45%"></div></div>
+        <div class="skill-name-row">Inteligência Artificial (Iniciante)</div>
+        <span class="skill-level-badge" style="color:#9b59b6;border-color:#9b59b6;background:#9b59b618;">Iniciante</span>
+      </div>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-name-row"><span>Gestão de Pessoas &amp; Liderança</span><span class="skill-pct">82%</span></div>
-        <div class="bar-track"><div class="bar-fill bar-blue" style="width:82%"></div></div>
+        <div class="skill-name-row">Gestão de Pessoas &amp; Liderança</div>
+        <span class="skill-level-badge" style="color:#00cfff;border-color:#00cfff;background:#00cfff18;">Avançado</span>
+      </div>
       </div>
     </div>
   </div>
@@ -828,12 +843,7 @@
 <script>
   const obs = new IntersectionObserver((e)=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.08});
   document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
-  window.addEventListener('load',()=>{
-    document.querySelectorAll('.bar-fill').forEach(bar=>{
-      const w=bar.style.width;bar.style.width='0';
-      setTimeout(()=>{bar.style.width=w;},400);
-    });
-  });
+
 </script>
 </body>
 </html>
